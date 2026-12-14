@@ -1,0 +1,8 @@
+# Claude Code: arquivos pessoais
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Segredos
+.env
+.env.*
+!.env.example
